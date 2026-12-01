@@ -443,6 +443,39 @@ body {
   transform: translate(-50%, -10px);
 }
 
+.military_service {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px auto 0;
+  color: #ffffff;
+  width: 50%;
+}
+
+.military_service-link {
+  flex: 1 1 300px;
+  background: #2c2c2e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.3s ease;
+  min-width: 0;
+  text-align: center;
+}
+
+.military_service-link {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+.military_service-link img {
+  max-width: 50%;
+  border-radius: 8px;
+  margin: 10px auto;
+  display: block;
+}
 
 @media (max-width: 768px) {
   .header {
@@ -517,4 +550,10 @@ body {
   .portfolio {
     margin-top: 80px;
   }
+
+  .military_service {
+  width: 90%;
 }
+}
+
+  

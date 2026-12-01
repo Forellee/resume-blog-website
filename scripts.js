@@ -26,6 +26,20 @@ cards.forEach(card => {
   });
 });
 
+// Анимация для карточек (ссылок)
+const military_service = document.querySelectorAll('.military_service-link');
+military_service.forEach(card => {
+  card.addEventListener('mouseenter', () => {
+    card.style.transition = 'transform 0.3s ease, box-shadow 0.3s ease';
+    card.style.transform = 'translateY(-6px) scale(1.03)';
+    card.style.boxShadow = '0 12px 24px rgba(0,0,0,0.15)';
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'translateY(0) scale(1)';
+    card.style.boxShadow = '0 4px 12px rgba(0,0,0,0.05)';
+  });
+});
+
 // Tooltip'ы
 function toggleTooltip(id) {
   const tooltip = document.getElementById(id);
